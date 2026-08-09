@@ -1,76 +1,99 @@
-<h1 align="center">Hey, I'm Ipsita 👋</h1>
-<h3 align="center">Student, builder, and full-time curious person — figuring out what I want to specialize in by shipping things across the stack</h3>
+[README (4).md](https://github.com/user-attachments/files/30869558/README.4.md)
+
+
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,100:a371f7&text=Ipsita%20Priyadarsini%20Panda&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Student%20Developer%20%7C%20Exploring%20Full-Stack%20Development%20%7C%20Open%20Source%20Contributor&descSize=22&descColor=FFFFFF&descAlignY=65" width="100%"/>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ipsitapp8&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+  <a href="https://komarev.com/ghpvc/?username=ipsitapp8">
+    <img src="https://komarev.com/ghpvc/?username=ipsitapp8&label=Profile%20views&color=00FFFF&style=flat-square" alt="ipsitapp8's profile views" />
+  </a>
 </p>
 
-I'm a CS student who hasn't picked a "lane" yet — and I'm okay with that. Right now that means bouncing between frontend, backend, a bit of ML/RL, and my first real steps into open source. This profile is basically a running log of that exploration.
+## 📌 About Me
+- 🎓  Student, currently exploring the full stack to figure out what I enjoy building most
+- 🛠️ Backend fundamentals with **Go** and **Python** (FastAPI, Flask)
+- 🎨 Frontend with **React / Next.js** and **TypeScript**
+- 🤖 Learning the foundations of **Machine Learning** and **Reinforcement Learning**
+- 🗄️ Databases — relational modeling & SQL
+- 🌱 Learning Git/GitHub workflows the real way — through actual PRs, not just tutorials
+- 🔍 Still exploring — building real things to find where I want to specialize
 
----
 
-### 🌱 Currently Learning / Exploring
-
-- Backend fundamentals with **Go** and **Python** (FastAPI, Flask)
-- Frontend with **React / Next.js** and **TypeScript**
-- Foundations of **Machine Learning** and **reinforcement learning**
-- **Databases** (relational modeling, SQL) and **Git/GitHub workflows** through real PRs
-- Trying to find out, through actually building things, what part of the stack I like most
-
-### 🛠️ Tech Stack & Skills
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=go,python,typescript,javascript,html,css" />
-
-**Frameworks & Libraries**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,flask,fastapi,nodejs" />
-
-**Tools & Platforms**
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,linux,vercel" />
-
-### 🚀 Featured Projects
-
-| Project | What it is | Built with |
-| --- | --- | --- |
-| **[SkillSprint](https://github.com/ipsitapp8/SkillSprintOJT)** · [live demo](https://skill-sprint-ojt.vercel.app) | A full-stack learning & skill-assessment platform — live quiz "Arenas," progress tracking, and real-time chat | Next.js, Tailwind, Prisma · Go, Gin, GORM |
-| **[Warehouse RL Environment](https://github.com/ipsitapp8/rl-environment)** | A production-style reinforcement-learning environment simulating warehouse operations (receiving, storage, order fulfillment, dispatch) for RL agent benchmarking | Python, FastAPI, Pydantic, Docker |
-
-*(More in progress — check my [pinned repos](https://github.com/ipsitapp8?tab=repositories) for what I'm currently building.)*
-
-### 🌍 Open Source Contributions
-
-My first real steps into contributing to projects bigger than my own:
-
-- ✅ **[goharbor/harbor](https://github.com/goharbor/harbor)** — [PR #23107](https://github.com/goharbor/harbor/pull/23107) *(merged)* — added a nil guard in the audit-ext manager's `Create` function. Harbor is a CNCF cloud-native container registry project with 28k+ stars — my first merged PR into a project of that size.
-- ✅ **[open-telemetry/opentelemetry-go-compile-instrumentation](https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation)** — [PR #823](https://github.com/open-telemetry/opentelemetry-go-compile-instrumentation/pull/823) *(merged)* — added missing `span.RecordError()` calls.
-- 🔎 Also opening PRs on **[Headlamp](https://github.com/kubernetes-sigs/headlamp)** (Kubernetes UI) and **[Harbor](https://github.com/goharbor/harbor)** UI fixes, currently in review.
-
-Contributing upstream has honestly taught me more about reading unfamiliar codebases than any course has — planning to keep doing more of it.
-
-### 📊 GitHub Stats
-
-<p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ipsitapp8&show_icons=true&theme=default&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ipsitapp8&layout=compact&hide_border=true" />
-</p>
-<p align="left">
-  <img src="https://streak-stats.demolab.com/?user=ipsitapp8&hide_border=true" alt="GitHub streak stats" />
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <a href="https://github.com/ipsitapp8">
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=ipsitapp8&cache_seconds=7200&layout=compact&theme=radical&border_radius=10" alt="ipsitapp8's GitHub Stats" />
+  </a>
+  <img src="https://streak-stats.demolab.com/?user=ipsitapp8&theme=radical&hide_border=true&cache_seconds=86400" alt="ipsitapp8's GitHub Streak" width="49%" />
 </p>
 
-### 📫 Let's Connect
 
-<p align="left">
-  <a href="mailto:ipsitapp8@gmail.com"><img src="https://img.shields.io/badge/Email-ipsitapp8%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/ipsita-priyadarsini-panda"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="https://leetcode.com/ipsitapp8"><img src="https://img.shields.io/badge/LeetCode-ipsitapp8-FFA116?style=flat-square&logo=leetcode&logoColor=white" /></a>
-  <a href="https://www.codechef.com/users/ipsitap25"><img src="https://img.shields.io/badge/CodeChef-ipsitap25-5B4638?style=flat-square&logo=codechef&logoColor=white" /></a>
+## 🛠️ Languages & Tools
+
+<h3 align="center">Programming Languages</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="Go" width="40" />
+
 </p>
 
-Always happy to talk about open source, Kubernetes/cloud-native stuff, or swap notes on what to learn next.
+<h3 align="center">Frontend</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="40" />&nbsp;&nbsp;
+  <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="40" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="40" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="40" />&nbsp;&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="40" />
 
----
+</p>
 
-<sub>💡 The stats section above isn't a static image — <code>github-readme-stats</code>, the top-languages card, and the streak counter are all hosted services that generate an SVG on the fly every time this page is viewed, by reading live data straight from the GitHub API for <code>ipsitapp8</code>. Same for the profile-views counter. Nothing here needs to be manually updated or self-hosted — commits, PRs, and streaks reflect automatically as I keep building.</sub>
+<h3 align="center">Backend</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="40" />&nbsp;&nbsp;
+  <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="Django" width="40" />&nbsp;&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/palletsprojects_flask/palletsprojects_flask-ar21.svg" alt="Flask" width="40" />
+
+</p>
+
+<h3 align="center">Database</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="40" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="40" />&nbsp;&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="40" />
+
+</p>
+
+<h3 align="center">DevOps & Cloud</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="40" />
+
+</p>
+
+<h3 align="center">Tools</h3>
+<p align="center">
+  <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="40" />&nbsp;&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="40" />&nbsp;&nbsp;
+  <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="40" />
+
+</p>
+
+<p align="center">
+  <a href="https://github.com/ipsitapp8">
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=ipsitapp8&langs_count=8&layout=compact&theme=radical&border_radius=10" alt="Top Languages" />
+  </a>
+</p>
+
+## 🔗 Connect with Me
+<p align="center">
+  <a href="mailto:ipsitapp8@gmail.com"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&color=00FFFF" alt="Ipsita Priyadarsini Panda's Email"/></a>&nbsp;&nbsp;
+  <a href="https://wa.me/918144298226"><img align="center" src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/czl9707/gh-space-shooter/main/example.gif" alt="Space shooter contribution graph" />
+</p>
+
