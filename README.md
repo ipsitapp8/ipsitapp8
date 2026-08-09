@@ -1,7 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=6,11,20,29&text=Ipsita%20Priyadarsini%20Panda&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Student%20Developer%20%7C%20Exploring%20Full-Stack%20Development%20%7C%20Open%20Source%20Contributor&descSize=18&descAlignY=55&textBg=false"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=4000&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=if%20(specialization%20%3D%3D%20null)%20%7B%20keepLearning();%7D" alt="Typing introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=4000&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=if%20(specialization%20%3D%3D%20null)%7B%20keepLearning();%7D" alt="Typing introduction" />
 </p>
 
 <p align="center">
@@ -30,9 +30,9 @@
 <p align="center">
   <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=ipsitapp8&theme=radical&radius=10" alt="ipsitapp8's Activity Graph" />
 </p>
-<div align="center">
-  <img src="profile-3d-city.svg" alt="3D City" width="100%" />
-</div>
+<p align="center">
+  <img src="/3d-city.gif" alt="3D City View Preview" width="100%" />
+</p>
 
 
 ## 🛠️ Languages & Tools
@@ -106,4 +106,3 @@
 <div align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" alt="Bottom Line" width="100%" />
 </div>
-
