@@ -1,4 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,100:a371f7&text=Ipsita%20Priyadarsini%20Panda&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Student%20Developer%20%7C%20Exploring%20Full-Stack%20Development%20%7C%20Open%20Source%20Contributor&descSize=22&descColor=FFFFFF&descAlignY=65" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,100:a371f7&text=Ipsita%20Priyadarsini%20Panda&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Student%20Developer%20%7C%20Exploring%20Full-Stack%20Development%20%7C%20Open%20Source%20Contributor&descSize=22&descColor=FFFFFF&descAlignY=65" />
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:f3e8ff,100:a371f7&text=Ipsita%20Priyadarsini%20Panda&fontSize=60&fontColor=1A1033&animation=fadeIn&fontAlignY=40&desc=Student%20Developer%20%7C%20Exploring%20Full-Stack%20Development%20%7C%20Open%20Source%20Contributor&descSize=22&descColor=2D1B45&descAlignY=65" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,100:a371f7&text=Ipsita%20Priyadarsini%20Panda&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Student%20Developer%20%7C%20Exploring%20Full-Stack%20Development%20%7C%20Open%20Source%20Contributor&descSize=22&descColor=FFFFFF&descAlignY=65" width="100%" alt="Ipsita Priyadarsini Panda banner" />
+</picture>
 
 <p align="center">
   <a href="https://komarev.com/ghpvc/?username=ipsitapp8">
@@ -21,9 +25,17 @@
 ## 📊 GitHub Stats & Trophies
 <p align="center">
   <a href="https://github.com/ipsitapp8">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=ipsitapp8&cache_seconds=7200&layout=compact&theme=radical&border_radius=10" alt="ipsitapp8's GitHub Stats" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=ipsitapp8&cache_seconds=7200&layout=compact&theme=radical&border_radius=10" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=ipsitapp8&cache_seconds=7200&layout=compact&theme=default&border_radius=10" />
+      <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=ipsitapp8&cache_seconds=7200&layout=compact&theme=radical&border_radius=10" alt="ipsitapp8's GitHub Stats" />
+    </picture>
   </a>
-  <img src="https://streak-stats.demolab.com/?user=ipsitapp8&theme=radical&hide_border=true&cache_seconds=86400" alt="ipsitapp8's GitHub Streak" width="49%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=ipsitapp8&theme=radical&hide_border=true&cache_seconds=86400" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=ipsitapp8&theme=default&hide_border=true&cache_seconds=86400" />
+    <img src="https://streak-stats.demolab.com/?user=ipsitapp8&theme=radical&hide_border=true&cache_seconds=86400" alt="ipsitapp8's GitHub Streak" width="49%" />
+  </picture>
 </p>
 
 
@@ -82,7 +94,11 @@
 
 <p align="center">
   <a href="https://github.com/ipsitapp8">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=ipsitapp8&langs_count=8&layout=compact&theme=radical&border_radius=10" alt="Top Languages" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=ipsitapp8&langs_count=8&layout=compact&theme=radical&border_radius=10" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=ipsitapp8&langs_count=8&layout=compact&theme=default&border_radius=10" />
+      <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=ipsitapp8&langs_count=8&layout=compact&theme=radical&border_radius=10" alt="Top Languages" />
+    </picture>
   </a>
 </p>
 
@@ -99,4 +115,3 @@
 <div align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" alt="Bottom Line" width="100%" />
 </div>
-
