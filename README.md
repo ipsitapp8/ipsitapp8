@@ -1,6 +1,3 @@
-[README (4).md](https://github.com/user-attachments/files/30869558/README.4.md)
-
-
 <img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,100:a371f7&text=Ipsita%20Priyadarsini%20Panda&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Student%20Developer%20%7C%20Exploring%20Full-Stack%20Development%20%7C%20Open%20Source%20Contributor&descSize=22&descColor=FFFFFF&descAlignY=65" width="100%"/>
 
 <p align="center">
@@ -8,6 +5,8 @@
     <img src="https://komarev.com/ghpvc/?username=ipsitapp8&label=Profile%20views&color=00FFFF&style=flat-square" alt="ipsitapp8's profile views" />
   </a>
 </p>
+
+<img src="https://i.pinimg.com/originals/eb/7f/0c/eb7f0ccf927c93aeedbb3cf100d6fd29.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
 - 🎓  Student, currently exploring the full stack to figure out what I enjoy building most
@@ -96,4 +95,8 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/czl9707/gh-space-shooter/main/example.gif" alt="Space shooter contribution graph" />
 </p>
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" alt="Bottom Line" width="100%" />
+</div>
 
