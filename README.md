@@ -1,8 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=venom&height=200&color=0:000000,100:a371f7" />
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=venom&height=200&color=0:f3e8ff,100:a371f7" />
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=200&color=0:000000,100:a371f7" width="100%" alt="" />
-</picture>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=200&color=a371f7" width="100%" alt="" />
 
 <h1 align="center">Ipsita Priyadarsini Panda</h1>
 <h3 align="center">Student Developer | Exploring Full-Stack Development | Open Source Contributor</h3>
